@@ -1,0 +1,7 @@
+[game]
+title = "Kapibara RPG"
+author = "Alex"
+version = "0.0.0.1"
+branch = "alpha"
+description = "RPG Framework per i kapibara amanti del fantasy"
+motto = "L'avventura ti aspetta!"
