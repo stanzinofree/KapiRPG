@@ -24,7 +24,7 @@ def display_banner(manifest):
 
     # Apply phosphorescent colors
     colored_title = Text(title_art, style="bold bright_green on black")
-    colored_motto = Text(motto_art, style="bold bright_magenta on black")
+    colored_motto = Text(motto_art, style="bold bright_white on black")
 
     # Create a panel for the textual logo
     header_content = Columns(
@@ -36,7 +36,7 @@ def display_banner(manifest):
         expand=True
     )
 
-    console.print(Panel(header_content, title="[bold yellow]Welcome to[/bold yellow]", border_style="blue"))
+    console.print(Panel(header_content, title="[bold yellow]Benvenuto[/bold yellow]", border_style="blue"))
 
     # Display game details
     details = Text()
