@@ -1,14 +1,12 @@
 # KapiRPG
 
-Benvenuti in KapiRPG, un framework per la creazione di giochi di ruolo testuali (Text-Based RPG) con un'interfaccia a riga di comando (CLI) moderna e accattivante.
-Questo progetto è sviluppato con un approccio modulare e progressivo, focalizzandosi sulla manutenibilità e l'espandibilità.
-Lo scopo principale e' quello di prendere confidenza con Python e mano a mano aggiungere nuovi pezzi in Rust, Zig, Go e Node.
-
+Benvenuti in KapiRPG, un framework per la creazione di giochi di ruolo testuali (Text-Based RPG) con un'interfaccia a riga di comando (CLI) moderna e accattivante. Questo progetto è sviluppato con un approccio modulare e progressivo, focalizzandosi sulla manutenibilità e l'espandibilità.
 
 ## Caratteristiche Principali
 
-*   **CLI Interattiva:** Un'interfaccia utente a riga di comando stilosa e reattiva, costruita con la libreria `rich`.
-*   **Banner Dinamico:** Banner di benvenuto personalizzabile con testo ASCII generato da `pyfiglet` e colori "fosforescenti".
+*   **Interfaccia Utente Testuale (TUI) con Textual:** Un'interfaccia utente robusta e interattiva, costruita con il framework `Textual` per una gestione avanzata di widget, eventi e layout.
+*   **Banner Dinamico:** Banner di benvenuto personalizzabile con testo ASCII generato da `pyfiglet` e colori "fosforescenti", visualizzato tramite `Textual`'s `Static` widgets.
+*   **Sistema di Salvataggio e Caricamento Dati:** Gestione automatica dei salvataggi con compressione in archivi `.zip` e decompressione al caricamento. Supporta fino a 3 salvataggi recenti.
 *   **Configurazione Flessibile:** Dati del gioco e configurazioni gestiti tramite file `manifest.toml`.
 *   **Comandi di Base:** Funzionalità iniziali per la gestione della versione, autore e test di configurazione.
 *   **Architettura Modulare:** Codice organizzato in moduli dedicati (`cli/`, `core/`, `data/`, `entities/`, `systems/`) per una facile manutenzione e aggiunta di nuove funzionalità.
@@ -28,7 +26,7 @@ Per avviare il progetto, assicurati di avere Python 3 installato.
     ```bash
     make venv
     ```
-    Questo creerà un ambiente virtuale (`.venv`) e installerà tutte le librerie necessarie (`rich`, `toml`, `pyfiglet`).
+    Questo creerà un ambiente virtuale (`.venv`) e installerà tutte le librerie necessarie (`rich`, `toml`, `pyfiglet`, `textual`).
 
 ## Avvio del Gioco
 
@@ -45,6 +43,7 @@ Questo comando avvierà l'applicazione, mostrerà il banner e ti porterà al pro
 Per comprendere meglio l'approccio di sviluppo e i progressi fatti, consulta i nostri articoli:
 
 *   [0. Inizio del Progetto: Un Approccio Progressivo alla CLI](docs/0_start.md)
+*   [1. Transizione a Textual: Costruire un'Interfaccia Utente Robusta](docs/1_tui.md)
 
 ---
 

@@ -1,3 +1,4 @@
 rich
 toml
 pyfiglet
+textual

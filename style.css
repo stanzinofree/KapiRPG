@@ -1,0 +1,37 @@
+Screen {
+    background: #202020;
+}
+
+Header {
+    background: #000080;
+    color: white;
+    height: 3;
+}
+
+Footer {
+    background: #000080;
+    color: white;
+    height: 3;
+}
+
+#main_content_area {
+    height: 1fr;
+}
+
+#game_output {
+    height: 80%;
+    border: solid green;
+    padding: 1;
+}
+
+#actions_display {
+    height: 20%;
+    border: solid blue;
+    padding: 1;
+}
+
+#command_input {
+    height: 5;
+    border: solid yellow;
+    padding: 1;
+}

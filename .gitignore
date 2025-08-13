@@ -8,3 +8,5 @@
 *.swo
 .DS_Store
 /.ropeproject/
+data/*
+.idea/KapiRPG.iml

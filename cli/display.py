@@ -1,11 +1,11 @@
-from rich.console import Console
 from rich.panel import Panel
 from rich.text import Text
 from rich.columns import Columns
 from rich.align import Align
 import pyfiglet
 
-console = Console()
+from textual.widgets import Static # New import
+from rich.console import Group # New import
 
 def display_banner(manifest):
     """Displays the game banner and information using rich."""
@@ -24,7 +24,7 @@ def display_banner(manifest):
 
     # Apply phosphorescent colors
     colored_title = Text(title_art, style="bold bright_green on black")
-    colored_motto = Text(motto_art, style="bold bright_white on black")
+    colored_motto = Text(motto_art, style="bold bright_magenta on black")
 
     # Create a panel for the textual logo
     header_content = Columns(
@@ -36,8 +36,9 @@ def display_banner(manifest):
         expand=True
     )
 
-    console.print(Panel(header_content, title="[bold yellow]Benvenuto[/bold yellow]", border_style="blue"))
-
+    # Instead of console.print, return a Static widget
+    banner_panel = Panel(header_content, title="[bold yellow]Welcome to[/bold yellow]", border_style="blue")
+    
     # Display game details
     details = Text()
     details.append(f"Author: ", style="bold cyan")
@@ -49,4 +50,7 @@ def display_banner(manifest):
     details.append(f"Description: ", style="bold cyan")
     details.append(f"{description}\n")
 
-    console.print(Panel(details, title="[bold yellow]Game Info[/bold yellow]", border_style="green"))
+    details_panel = Panel(details, title="[bold yellow]Game Info[/bold yellow]", border_style="green")
+
+    # Return a Group of rich renderables
+    return Group(banner_panel, details_panel)
